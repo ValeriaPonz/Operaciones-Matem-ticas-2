@@ -17,3 +17,12 @@ if (num % 2 == 0):
     print("El número introducido es par: " + numeUsu)
 elif (num % 2 !=0):
     print("El número introducido no es par: " + numeUsu)
+
+#========================================Carol=========================================#
+#Calcula el valor exponencial de un número dado una base y un exponente.
+base = float(input("Ingrese la base: "))
+exponente = float(input("Ingrese el exponente: "))
+
+resultado = base ** exponente
+
+print("Resultado:", resultado)
